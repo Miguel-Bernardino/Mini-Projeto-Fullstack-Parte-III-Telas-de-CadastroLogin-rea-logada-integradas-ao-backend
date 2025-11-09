@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: Poppins-Bold;
+    src: url("./assets/fonts/Poppins-Bold.ttf");
+}
+
+@font-face {
+    font-family: Poppins-BoldItalix;
+    src: url("./assets/fonts/Poppins-BoldItalic.ttf");
+}
+
+@font-face {
+    font-family: Poppins-ExtraBold;
+    src: url("./assets/fonts/Poppins-ExtraBold.ttf");
+}
+
+@font-face {
+    font-family: Poppins-ExtraBoldItalic;
+    src: url("./assets/fonts/Poppins-ExtraBoldItalic.ttf");
+}
+
+@font-face {
+    font-family: Poppins-Italic;
+    src: url("./assets/fonts/Poppins-Italic.ttf");
+}
+
+@font-face {
+    font-family: Poppins-Regular;
+    src: url("./assets/fonts/Poppins-Regular.ttf");
+}
+
+body {
+
+    margin: 0;  
+    padding: 0;
+
+    display: flex;
+    justify-content: center;
+    align-self: center;
+
+}
+
+html {
+    
+    min-height: 100%;
+
+    width: 100%;
+
+    margin: 0;  
+    padding: 0;
+
+    display: flex;
+    justify-content: center;
+    
+    
+    background-color: hsl(0,0%,86%);
+    
+}

@@ -1,0 +1,202 @@
+.task-main  {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+    padding-left: 1vw;
+
+    border-radius: 0.7rem;
+    box-shadow: 0 0px 10px rgba(0, 0, 0, 0.5);
+
+    padding: 0.5vh;
+
+    margin: 3vh 0vw;
+}
+
+.task-checkbox {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: hsl(259, 100%, 65%);
+    transition: all 0.2s;
+    margin-right: 1vw;
+    flex-shrink: 0;
+}
+
+.task-checkbox:hover {
+    opacity: 0.7;
+    transform: scale(1.1);
+}
+
+.task-title {
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 1.5vw;
+    font-weight: 500;
+
+    opacity: 0.8;
+
+    margin-left: 1vw;
+    
+    transition: all 0.3s;
+
+}
+
+.task-completed {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+
+.task-buttons {
+
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    
+    gap: 1vw;
+    
+    margin-right: 2vw;
+    
+    color: hsl(259, 100%, 65%);
+
+    width: 100%;
+
+}
+
+.task-button-li{
+    
+    display: flex;
+    align-items: center;
+}
+
+.task-button-li:hover {
+
+    opacity: 0.65;
+    cursor: pointer;
+}
+
+.task-delete-button {
+    
+    color: red;
+
+}
+
+.svg {
+    /*margin-top: 0.2vw;*/ 
+    width:  3vw;
+    height: 3vh;
+}
+
+.svg:hover {
+
+    opacity: 0.65;
+    cursor: pointer;
+
+}
+
+@media ((max-width: 1023px) and (orientation: portrait)) {
+
+    .task-main  {
+
+        padding-left: 2vw;
+        
+    }
+
+    .task-checkbox {
+        margin-right: 2vw;
+    }
+
+    .task-title {
+        
+        font-size: 3.5vw;
+        
+    }
+
+    .task-buttons {
+
+        gap: 3vw;
+        
+    }
+
+    .svg {
+        
+        width:  4.5vw;
+        height: 4.5vh;
+        
+    }
+}
+
+@media ((max-width: 1023px) and (orientation: landscape)) {
+
+    .task-main  {
+
+        padding-left: 2vw;
+        
+    }
+
+    .task-checkbox {
+        margin-right: 1.5vw;
+    }
+
+    .task-title {
+        
+        font-size: 2.5vw;
+        
+    }
+
+    .task-buttons {
+
+        gap: 2.5vw;
+        
+    }
+
+    .svg {
+        
+        width:  fit-content;
+        height: 7vh;
+        
+    }
+}
+
+@media (max-width: 767px) {
+
+    .task-main  {
+
+        padding-left: 3vw;
+        
+    }
+
+    .task-checkbox {
+        margin-right: 3vw;
+    }
+
+    .task-title {
+        
+        font-size: 5.5vw;
+        
+    }
+
+    .task-buttons {
+
+        gap: 5vw;
+        
+    }
+
+    .svg {
+        
+        width:  6.5vw;
+        height: 6.5vh;
+        
+    }
+    
+
+}

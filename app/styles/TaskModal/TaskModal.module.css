@@ -1,0 +1,626 @@
+/* Form Styles */
+.form {
+    min-width: 30vw;
+}
+
+.formGroup {
+    margin-bottom: 2vh;
+}
+
+.label {
+    display: block;
+    font-size: 1.2vw;
+    font-weight: 500;
+    color: #374151;
+    margin-bottom: 0.8vh;
+}
+
+.input {
+    width: 100%;
+    padding: 1vh 1vw;
+    font-size: 1.1vw;
+    border: 1px solid #d1d5db;
+    border-radius: 0.5vw;
+    transition: all 0.2s;
+}
+
+.input:focus {
+    outline: none;
+    border-color: hsl(259, 100%, 65%);
+    box-shadow: 0 0 0 3px hsla(259, 100%, 65%, 0.1);
+}
+
+.textarea {
+    width: 100%;
+    padding: 1vh 1vw;
+    font-size: 1.1vw;
+    border: 1px solid #d1d5db;
+    border-radius: 0.5vw;
+    resize: vertical;
+    font-family: inherit;
+    transition: all 0.2s;
+}
+
+.textarea:focus {
+    outline: none;
+    border-color: hsl(259, 100%, 65%);
+    box-shadow: 0 0 0 3px hsla(259, 100%, 65%, 0.1);
+}
+
+.buttonGroup {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1vw;
+    margin-top: 3vh;
+}
+
+.cancelButton {
+    padding: 1vh 2vw;
+    font-size: 1.1vw;
+    font-weight: 500;
+    color: #6b7280;
+    background-color: #f3f4f6;
+    border: none;
+    border-radius: 0.5vw;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.cancelButton:hover {
+    background-color: #e5e7eb;
+}
+
+.submitButton {
+    padding: 1vh 2vw;
+    font-size: 1.1vw;
+    font-weight: 500;
+    color: white;
+    background-color: hsl(259, 100%, 65%);
+    border: none;
+    border-radius: 0.5vw;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.submitButton:hover {
+    background-color: hsl(259, 100%, 55%);
+}
+
+/* Filter Styles */
+.filterContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5vh;
+    min-width: 25vw;
+}
+
+/* Search Styles */
+.searchSection {
+    margin-bottom: 1vh;
+}
+
+.searchLabel {
+    display: block;
+    font-size: 1.1vw;
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 1vh;
+}
+
+.searchInputGroup {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.searchInput {
+    width: 100%;
+    padding: 1.2vh 1.2vw;
+    padding-right: 3vw;
+    font-size: 1.1vw;
+    border: 2px solid #d1d5db;
+    border-radius: 0.6vw;
+    transition: all 0.2s;
+}
+
+.searchInput:focus {
+    outline: none;
+    border-color: hsl(259, 100%, 65%);
+    box-shadow: 0 0 0 3px hsla(259, 100%, 65%, 0.1);
+}
+
+.searchClearButton {
+    position: absolute;
+    right: 1vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5vh;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #9ca3af;
+    transition: color 0.2s;
+}
+
+.searchClearButton:hover {
+    color: #6b7280;
+}
+
+.searchClearIcon {
+    width: 1.5vw;
+    height: 1.5vw;
+}
+
+.filterDivider {
+    height: 1px;
+    background-color: #e5e7eb;
+    margin: 1.5vh 0;
+}
+
+.filterLabel {
+    font-size: 1.1vw;
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 0.5vh;
+}
+
+.filterOption {
+    display: flex;
+    align-items: center;
+    gap: 1.5vw;
+    padding: 1.5vh 1.5vw;
+    border: 2px solid #e5e7eb;
+    border-radius: 0.8vw;
+    background-color: white;
+    cursor: pointer;
+    transition: all 0.2s;
+    text-align: left;
+}
+
+.filterOption:hover {
+    border-color: hsl(259, 100%, 65%);
+    background-color: hsla(259, 100%, 65%, 0.05);
+}
+
+.filterActive {
+    border-color: hsl(259, 100%, 65%);
+    background-color: hsla(259, 100%, 65%, 0.1);
+}
+
+.filterIcon {
+    width: 3vw;
+    height: 3vw;
+    color: hsl(259, 100%, 65%);
+    flex-shrink: 0;
+}
+
+.filterTitle {
+    font-size: 1.3vw;
+    font-weight: 600;
+    color: #1f2937;
+    margin: 0 0 0.5vh 0;
+}
+
+.filterDescription {
+    font-size: 1vw;
+    color: #6b7280;
+    margin: 0;
+}
+
+/* Details Styles */
+.detailsContainer {
+    min-width: 30vw;
+}
+
+.detailSection {
+    margin-bottom: 2.5vh;
+}
+
+.detailSection:last-child {
+    margin-bottom: 0;
+}
+
+.detailLabel {
+    font-size: 1vw;
+    font-weight: 600;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin: 0 0 1vh 0;
+}
+
+.detailValue {
+    font-size: 1.2vw;
+    color: #1f2937;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.statusBadge {
+    display: inline-block;
+    padding: 0.8vh 1.5vw;
+    font-size: 1.1vw;
+    font-weight: 500;
+    border-radius: 2vw;
+}
+
+.statusActive {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+.statusCompleted {
+    background-color: #d1fae5;
+    color: #065f46;
+}
+
+/* Delete Confirmation Styles */
+.deleteContainer {
+    text-align: center;
+    min-width: 25vw;
+}
+
+.deleteIcon {
+    display: inline-flex;
+    padding: 2vh;
+    background-color: #fee2e2;
+    border-radius: 50%;
+    margin-bottom: 2vh;
+}
+
+.deleteIcon svg {
+    width: 4vw;
+    height: 4vw;
+    color: #dc2626;
+}
+
+.deleteMessage {
+    font-size: 1.2vw;
+    color: #1f2937;
+    margin: 0 0 1.5vh 0;
+    line-height: 1.5;
+}
+
+.deleteWarning {
+    font-size: 1vw;
+    color: #dc2626;
+    margin: 0 0 3vh 0;
+}
+
+.deleteButton {
+    padding: 1vh 2vw;
+    font-size: 1.1vw;
+    font-weight: 500;
+    color: white;
+    background-color: #dc2626;
+    border: none;
+    border-radius: 0.5vw;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.deleteButton:hover {
+    background-color: #b91c1c;
+}
+
+/* Responsividade Tablet (Portrait) */
+@media ((max-width: 1023px) and (orientation: portrait)) {
+    .form {
+        min-width: 50vw;
+    }
+
+    .label {
+        font-size: 2vw;
+        margin-bottom: 1vh;
+    }
+
+    .input,
+    .textarea {
+        font-size: 1.8vw;
+        padding: 1.5vh 1.5vw;
+    }
+
+    .cancelButton,
+    .submitButton,
+    .deleteButton {
+        font-size: 1.8vw;
+        padding: 1.5vh 3vw;
+    }
+
+    .filterContainer {
+        min-width: 40vw;
+    }
+
+    .searchLabel,
+    .filterLabel {
+        font-size: 1.8vw;
+    }
+
+    .searchInput {
+        font-size: 1.8vw;
+        padding: 1.5vh 1.5vw;
+        padding-right: 5vw;
+    }
+
+    .searchClearIcon {
+        width: 2.5vw;
+        height: 2.5vw;
+    }
+
+    .filterIcon {
+        width: 5vw;
+        height: 5vw;
+    }
+
+    .filterTitle {
+        font-size: 2.2vw;
+    }
+
+    .filterDescription {
+        font-size: 1.6vw;
+    }
+
+    .filterOption {
+        padding: 2vh 2vw;
+    }
+
+    .detailsContainer {
+        min-width: 50vw;
+    }
+
+    .detailLabel {
+        font-size: 1.6vw;
+    }
+
+    .detailValue {
+        font-size: 2vw;
+    }
+
+    .statusBadge {
+        font-size: 1.8vw;
+        padding: 1vh 2vw;
+    }
+
+    .deleteContainer {
+        min-width: 40vw;
+    }
+
+    .deleteIcon svg {
+        width: 6vw;
+        height: 6vw;
+    }
+
+    .deleteMessage {
+        font-size: 2vw;
+    }
+
+    .deleteWarning {
+        font-size: 1.6vw;
+    }
+}
+
+/* Responsividade Tablet (Landscape) */
+@media ((max-width: 1023px) and (orientation: landscape)) {
+    .form {
+        min-width: 45vw;
+    }
+
+    .label {
+        font-size: 1.6vw;
+    }
+
+    .input,
+    .textarea {
+        font-size: 1.5vw;
+        padding: 1.2vh 1.3vw;
+    }
+
+    .cancelButton,
+    .submitButton,
+    .deleteButton {
+        font-size: 1.5vw;
+        padding: 1.2vh 2.5vw;
+    }
+
+    .filterContainer {
+        min-width: 35vw;
+    }
+
+    .searchLabel,
+    .filterLabel {
+        font-size: 1.5vw;
+    }
+
+    .searchInput {
+        font-size: 1.5vw;
+        padding: 1.2vh 1.3vw;
+        padding-right: 4vw;
+    }
+
+    .searchClearIcon {
+        width: 2vw;
+        height: 2vw;
+    }
+
+    .filterIcon {
+        width: 4vw;
+        height: 4vw;
+    }
+
+    .filterTitle {
+        font-size: 1.8vw;
+    }
+
+    .filterDescription {
+        font-size: 1.3vw;
+    }
+
+    .detailsContainer {
+        min-width: 45vw;
+    }
+
+    .detailLabel {
+        font-size: 1.3vw;
+    }
+
+    .detailValue {
+        font-size: 1.6vw;
+    }
+
+    .statusBadge {
+        font-size: 1.5vw;
+    }
+
+    .deleteContainer {
+        min-width: 35vw;
+    }
+
+    .deleteIcon svg {
+        width: 5vw;
+        height: 5vw;
+    }
+
+    .deleteMessage {
+        font-size: 1.6vw;
+    }
+
+    .deleteWarning {
+        font-size: 1.3vw;
+    }
+}
+
+/* Responsividade Mobile */
+@media (max-width: 767px) {
+    .form {
+        min-width: 80vw;
+    }
+
+    .formGroup {
+        margin-bottom: 2.5vh;
+    }
+
+    .label {
+        font-size: 4vw;
+        margin-bottom: 1.2vh;
+    }
+
+    .input,
+    .textarea {
+        font-size: 3.5vw;
+        padding: 2vh 3vw;
+        border-radius: 1.5vw;
+    }
+
+    .buttonGroup {
+        flex-direction: column;
+        gap: 1.5vh;
+    }
+
+    .cancelButton,
+    .submitButton,
+    .deleteButton {
+        width: 100%;
+        font-size: 3.5vw;
+        padding: 2vh 4vw;
+        border-radius: 1.5vw;
+    }
+
+    .filterContainer {
+        min-width: 75vw;
+        gap: 2vh;
+    }
+
+    .searchLabel,
+    .filterLabel {
+        font-size: 3.5vw;
+        margin-bottom: 1.2vh;
+    }
+
+    .searchInput {
+        font-size: 3.5vw;
+        padding: 2vh 3vw;
+        padding-right: 10vw;
+        border-radius: 2vw;
+    }
+
+    .searchClearButton {
+        right: 3vw;
+    }
+
+    .searchClearIcon {
+        width: 4vw;
+        height: 4vw;
+    }
+
+    .filterDivider {
+        margin: 2vh 0;
+    }
+
+    .filterOption {
+        padding: 2vh 3vw;
+        gap: 3vw;
+        border-radius: 2vw;
+    }
+
+    .filterIcon {
+        width: 8vw;
+        height: 8vw;
+    }
+
+    .filterTitle {
+        font-size: 4.5vw;
+        margin-bottom: 0.8vh;
+    }
+
+    .filterDescription {
+        font-size: 3vw;
+    }
+
+    .detailsContainer {
+        min-width: 80vw;
+    }
+
+    .detailSection {
+        margin-bottom: 3vh;
+    }
+
+    .detailLabel {
+        font-size: 3vw;
+        margin-bottom: 1.2vh;
+    }
+
+    .detailValue {
+        font-size: 3.8vw;
+    }
+
+    .statusBadge {
+        font-size: 3.5vw;
+        padding: 1.2vh 3vw;
+        border-radius: 4vw;
+    }
+
+    .deleteContainer {
+        min-width: 75vw;
+    }
+
+    .deleteIcon {
+        padding: 2.5vh;
+        margin-bottom: 2.5vh;
+    }
+
+    .deleteIcon svg {
+        width: 10vw;
+        height: 10vw;
+    }
+
+    .deleteMessage {
+        font-size: 4vw;
+        margin-bottom: 2vh;
+    }
+
+    .deleteWarning {
+        font-size: 3.2vw;
+        margin-bottom: 3.5vh;
+    }
+}

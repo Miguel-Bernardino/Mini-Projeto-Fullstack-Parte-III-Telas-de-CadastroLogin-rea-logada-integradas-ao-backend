@@ -1,0 +1,189 @@
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    animation: fadeIn 0.2s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.modal {
+    background: white;
+    border-radius: 1.5vw;
+    box-shadow: 0 10px 50px rgba(0, 0, 0, 0.3);
+    max-width: 90vw;
+    max-height: 90vh;
+    overflow-y: auto;
+    animation: slideIn 0.3s ease-out;
+    position: relative;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2vh 2vw;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.title {
+    font-size: 2vw;
+    font-weight: 600;
+    color: #1f2937;
+    margin: 0;
+}
+
+.closeButton {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.5vh 0.5vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.5vw;
+    transition: background-color 0.2s;
+}
+
+.closeButton:hover {
+    background-color: #f3f4f6;
+}
+
+.closeIcon {
+    width: 2vw;
+    height: 2vw;
+    color: #6b7280;
+}
+
+.content {
+    padding: 2vh 2vw;
+}
+
+.modal::-webkit-scrollbar {
+    width: 0.5vw;
+}
+
+.modal::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 0.5vw;
+}
+
+.modal::-webkit-scrollbar-thumb {
+    background: hsl(259, 100%, 65%);
+    border-radius: 0.5vw;
+}
+
+.modal::-webkit-scrollbar-thumb:hover {
+    background: hsl(259, 100%, 55%);
+}
+
+/* Responsividade Tablet (Portrait) */
+@media ((max-width: 1023px) and (orientation: portrait)) {
+    .modal {
+        max-width: 85vw;
+        max-height: 85vh;
+    }
+
+    .title {
+        font-size: 3.5vw;
+    }
+
+    .closeIcon {
+        width: 3.5vw;
+        height: 3.5vw;
+    }
+
+    .header {
+        padding: 2.5vh 3vw;
+    }
+
+    .content {
+        padding: 2.5vh 3vw;
+    }
+}
+
+/* Responsividade Tablet (Landscape) */
+@media ((max-width: 1023px) and (orientation: landscape)) {
+    .modal {
+        max-width: 80vw;
+        max-height: 80vh;
+    }
+
+    .title {
+        font-size: 2.5vw;
+    }
+
+    .closeIcon {
+        width: 3vw;
+        height: 3vw;
+    }
+
+    .header {
+        padding: 2vh 2.5vw;
+    }
+
+    .content {
+        padding: 2vh 2.5vw;
+    }
+}
+
+/* Responsividade Mobile */
+@media (max-width: 767px) {
+    .modal {
+        max-width: 95vw;
+        max-height: 90vh;
+        border-radius: 3vw;
+    }
+
+    .title {
+        font-size: 5vw;
+    }
+
+    .closeIcon {
+        width: 5vw;
+        height: 5vw;
+    }
+
+    .header {
+        padding: 2vh 4vw;
+    }
+
+    .content {
+        padding: 2vh 4vw;
+    }
+
+    .closeButton {
+        padding: 1vh 1.5vw;
+    }
+
+    .modal::-webkit-scrollbar {
+        width: 1vw;
+    }
+}
